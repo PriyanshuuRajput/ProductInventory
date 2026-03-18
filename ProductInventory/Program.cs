@@ -1,5 +1,10 @@
+using Infrastructure.AppDbContext;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddDbContext<AppDatabaseContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("dbcs")));
 // Add services to the container.
 
 builder.Services.AddControllers();

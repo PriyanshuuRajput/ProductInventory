@@ -1,0 +1,17 @@
+﻿namespace Domain.Entities
+{
+    public class Product
+    {
+        public int Id { get; set; }
+        public string Title { get; set; } = string.Empty;
+        public string? Description { get; set; }
+        public decimal Price { get; set; }
+        public double DiscountPercentage { get; set; }
+        public double Rating { get; set; }
+        public int Stock { get; set; }
+        public string Brand { get; set; } = string.Empty;
+        public string Sku { get; set; } = string.Empty;
+        public string? AvailabilityStatus { get; set; }
+        public string? Image {  get; set; }
+    }
+}
